@@ -1,0 +1,31 @@
+{
+  "version": 2,
+  "dgSpecHash": "9iE3sxfcMOI=",
+  "success": true,
+  "projectFilePath": "C:\\TuanHuy\\Study\\MakeDocument\\DocConverter\\DocConverter.Core\\DocConverter.Core.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\tuanhuy.nguyen\\.nuget\\packages\\bblanchon.pdfium.linux\\160.0.8193\\bblanchon.pdfium.linux.160.0.8193.nupkg.sha512",
+    "C:\\Users\\tuanhuy.nguyen\\.nuget\\packages\\bblanchon.pdfium.macos\\160.0.8193\\bblanchon.pdfium.macos.160.0.8193.nupkg.sha512",
+    "C:\\Users\\tuanhuy.nguyen\\.nuget\\packages\\bblanchon.pdfium.win32\\160.0.8193\\bblanchon.pdfium.win32.160.0.8193.nupkg.sha512",
+    "C:\\Users\\tuanhuy.nguyen\\.nuget\\packages\\documentformat.openxml\\3.5.1\\documentformat.openxml.3.5.1.nupkg.sha512",
+    "C:\\Users\\tuanhuy.nguyen\\.nuget\\packages\\documentformat.openxml.framework\\3.5.1\\documentformat.openxml.framework.3.5.1.nupkg.sha512",
+    "C:\\Users\\tuanhuy.nguyen\\.nuget\\packages\\microsoft.bcl.memory\\11.0.1\\microsoft.bcl.memory.11.0.1.nupkg.sha512",
+    "C:\\Users\\tuanhuy.nguyen\\.nuget\\packages\\microsoft.net.illink.tasks\\10.0.16\\microsoft.net.illink.tasks.10.0.16.nupkg.sha512",
+    "C:\\Users\\tuanhuy.nguyen\\.nuget\\packages\\pdftoimage\\6.1.0\\pdftoimage.6.1.0.nupkg.sha512",
+    "C:\\Users\\tuanhuy.nguyen\\.nuget\\packages\\questpdf\\2026.9.2\\questpdf.2026.9.2.nupkg.sha512",
+    "C:\\Users\\tuanhuy.nguyen\\.nuget\\packages\\skiasharp\\4.159.0\\skiasharp.4.159.0.nupkg.sha512",
+    "C:\\Users\\tuanhuy.nguyen\\.nuget\\packages\\skiasharp.nativeassets.linux.nodependencies\\4.159.0\\skiasharp.nativeassets.linux.nodependencies.4.159.0.nupkg.sha512",
+    "C:\\Users\\tuanhuy.nguyen\\.nuget\\packages\\skiasharp.nativeassets.macos\\4.159.0\\skiasharp.nativeassets.macos.4.159.0.nupkg.sha512",
+    "C:\\Users\\tuanhuy.nguyen\\.nuget\\packages\\skiasharp.nativeassets.win32\\4.159.0\\skiasharp.nativeassets.win32.4.159.0.nupkg.sha512",
+    "C:\\Users\\tuanhuy.nguyen\\.nuget\\packages\\system.io.packaging\\10.0.2\\system.io.packaging.10.0.2.nupkg.sha512",
+    "C:\\Users\\tuanhuy.nguyen\\.nuget\\packages\\uglytoad.pdfpig\\1.7.0-custom-5\\uglytoad.pdfpig.1.7.0-custom-5.nupkg.sha512",
+    "C:\\Users\\tuanhuy.nguyen\\.nuget\\packages\\uglytoad.pdfpig.core\\1.7.0-custom-5\\uglytoad.pdfpig.core.1.7.0-custom-5.nupkg.sha512",
+    "C:\\Users\\tuanhuy.nguyen\\.nuget\\packages\\uglytoad.pdfpig.fonts\\1.7.0-custom-5\\uglytoad.pdfpig.fonts.1.7.0-custom-5.nupkg.sha512",
+    "C:\\Users\\tuanhuy.nguyen\\.nuget\\packages\\uglytoad.pdfpig.tokenization\\1.7.0-custom-5\\uglytoad.pdfpig.tokenization.1.7.0-custom-5.nupkg.sha512",
+    "C:\\Users\\tuanhuy.nguyen\\.nuget\\packages\\uglytoad.pdfpig.tokens\\1.7.0-custom-5\\uglytoad.pdfpig.tokens.1.7.0-custom-5.nupkg.sha512",
+    "C:\\Users\\tuanhuy.nguyen\\.nuget\\packages\\microsoft.netcore.app.runtime.win-x64\\10.0.16\\microsoft.netcore.app.runtime.win-x64.10.0.16.nupkg.sha512",
+    "C:\\Users\\tuanhuy.nguyen\\.nuget\\packages\\microsoft.windowsdesktop.app.runtime.win-x64\\10.0.16\\microsoft.windowsdesktop.app.runtime.win-x64.10.0.16.nupkg.sha512",
+    "C:\\Users\\tuanhuy.nguyen\\.nuget\\packages\\microsoft.aspnetcore.app.runtime.win-x64\\10.0.16\\microsoft.aspnetcore.app.runtime.win-x64.10.0.16.nupkg.sha512"
+  ],
+  "logs": []
+}

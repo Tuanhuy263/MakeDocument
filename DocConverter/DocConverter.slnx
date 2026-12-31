@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="DocConverter.App/DocConverter.App.csproj" />
+  <Project Path="DocConverter.Core/DocConverter.Core.csproj" />
+</Solution>

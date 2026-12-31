@@ -1,0 +1,5 @@
+c:\TuanHuy\Study\MakeDocument\dist\app\DocConverter.App.pdb
+c:\TuanHuy\Study\MakeDocument\dist\app\libSkiaSharp.pdb
+c:\TuanHuy\Study\MakeDocument\dist\app\DocConverter.Core.pdb
+c:\TuanHuy\Study\MakeDocument\dist\app\questpdf_fonts_lato.br
+c:\TuanHuy\Study\MakeDocument\dist\app\DocConverter.App.exe

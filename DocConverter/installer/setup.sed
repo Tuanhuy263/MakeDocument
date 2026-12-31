@@ -1,0 +1,47 @@
+[Version]
+Class=IEXPRESS
+SEDVersion=3
+[Options]
+PackagePurpose=InstallApp
+ShowInstallProgramWindow=0
+HideExtractAnimation=0
+UseLongFileName=1
+InsideCompressed=0
+CAB_FixedSize=0
+CAB_ResvCodeSigning=0
+RebootMode=N
+InstallPrompt=%InstallPrompt%
+DisplayLicense=%DisplayLicense%
+FinishMessage=%FinishMessage%
+TargetName=%TargetName%
+FriendlyName=%FriendlyName%
+AppLaunched=%AppLaunched%
+PostInstallCmd=%PostInstallCmd%
+AdminQuietInstCmd=%AdminQuietInstCmd%
+UserQuietInstCmd=%UserQuietInstCmd%
+SourceFiles=SourceFiles
+[Strings]
+InstallPrompt=Install DocConverter? The .NET 10 runtime is included - nothing else is needed.
+DisplayLicense=
+FinishMessage=
+TargetName=C:\TuanHuy\Study\MakeDocument\dist\DocConverter-Setup.exe
+FriendlyName=DocConverter Setup
+AppLaunched=cmd /c install.cmd
+PostInstallCmd=<None>
+AdminQuietInstCmd=
+UserQuietInstCmd=
+FILE0="install.cmd"
+FILE1="install.ps1"
+FILE2="uninstall.ps1"
+FILE3="DocConverter.App.exe"
+FILE4="questpdf_fonts_lato.br"
+[SourceFiles]
+SourceFiles0=C:\TuanHuy\Study\MakeDocument\DocConverter\installer\
+SourceFiles1=C:\TuanHuy\Study\MakeDocument\dist\app\
+[SourceFiles0]
+%FILE0%=
+%FILE1%=
+%FILE2%=
+[SourceFiles1]
+%FILE3%=
+%FILE4%=

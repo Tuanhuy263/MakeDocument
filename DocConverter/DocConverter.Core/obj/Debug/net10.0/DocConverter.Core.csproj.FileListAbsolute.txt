@@ -1,0 +1,14 @@
+C:\TuanHuy\Study\MakeDocument\DocConverter\DocConverter.Core\bin\Debug\net10.0\questpdf_fonts_lato.br
+C:\TuanHuy\Study\MakeDocument\DocConverter\DocConverter.Core\bin\Debug\net10.0\DocConverter.Core.deps.json
+C:\TuanHuy\Study\MakeDocument\DocConverter\DocConverter.Core\bin\Debug\net10.0\DocConverter.Core.dll
+C:\TuanHuy\Study\MakeDocument\DocConverter\DocConverter.Core\bin\Debug\net10.0\DocConverter.Core.pdb
+C:\TuanHuy\Study\MakeDocument\DocConverter\DocConverter.Core\obj\Debug\net10.0\DocConverter.Core.csproj.AssemblyReference.cache
+C:\TuanHuy\Study\MakeDocument\DocConverter\DocConverter.Core\obj\Debug\net10.0\DocConverter.Core.GeneratedMSBuildEditorConfig.editorconfig
+C:\TuanHuy\Study\MakeDocument\DocConverter\DocConverter.Core\obj\Debug\net10.0\DocConverter.Core.AssemblyInfoInputs.cache
+C:\TuanHuy\Study\MakeDocument\DocConverter\DocConverter.Core\obj\Debug\net10.0\DocConverter.Core.AssemblyInfo.cs
+C:\TuanHuy\Study\MakeDocument\DocConverter\DocConverter.Core\obj\Debug\net10.0\DocConverter.Core.csproj.CoreCompileInputs.cache
+C:\TuanHuy\Study\MakeDocument\DocConverter\DocConverter.Core\obj\Debug\net10.0\DocConverter.Core.dll
+C:\TuanHuy\Study\MakeDocument\DocConverter\DocConverter.Core\obj\Debug\net10.0\refint\DocConverter.Core.dll
+C:\TuanHuy\Study\MakeDocument\DocConverter\DocConverter.Core\obj\Debug\net10.0\DocConverter.Core.pdb
+C:\TuanHuy\Study\MakeDocument\DocConverter\DocConverter.Core\obj\Debug\net10.0\ref\DocConverter.Core.dll
+C:\TuanHuy\Study\MakeDocument\DocConverter\DocConverter.Core\obj\Debug\net10.0\DocConve.3D263CED.Up2Date
